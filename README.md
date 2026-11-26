@@ -1,72 +1,34 @@
-# Equilibrium Multi — site institucional
+# Site da Equilibrium Multi
 
-Reformulação do site da **Equilibrium Multi – Serviços de Saúde**, criada com React, TypeScript, Vite, Tailwind CSS, Three.js, React Three Fiber, Drei, Framer Motion e Lucide React.
+Site estático (HTML, CSS e JavaScript, sem dependências no navegador) da Equilibrium Multi Serviços de Saúde, para o GitHub Pages. Mesma base técnica do site da Cirmed e da Medvita, com a identidade visual do site atual da Equilibrium (Wix): turquesa e ciano do logo, faixa ciano sólida, quadro do formulário em azul com botão marinho e fonte Montserrat.
 
-## Rodar localmente
+O rascunho anterior em React (setembro) está guardado no branch `rascunho-react`.
 
-Requer Node.js LTS.
+## Páginas
 
-```bash
-npm install
-npm run dev
-```
+| Arquivo | Conteúdo |
+| --- | --- |
+| `servicos.html` | Serviços: quem atendemos, o que a Equilibrium faz, montar equipe (8 profissionais + especialidades) pelo WhatsApp, etapas e licitações |
+| `index.html` | Por enquanto leva para `servicos.html` |
+| `404.html` | Página não encontrada |
 
-Para testar a versão final: `npm run build` e `npm run preview`.
+## O que a Equilibrium faz
 
-## Onde editar
+Terceirização e gestão de profissionais de saúde: médicos de várias especialidades e equipes multiprofissionais (enfermeiros, técnicos de enfermagem, fisioterapeutas, psicólogos, fonoaudiólogos, nutricionistas, dentistas e outros), para hospitais públicos e privados, prefeituras, secretarias de saúde, organizações sociais e unidades de saúde em todo o Brasil. Mesma proposta comercial da Cirmed e da Medvita, com texto e identidade próprios.
 
-- **Contatos, WhatsApp, CNPJ, endereço, redes sociais, endpoint do formulário e responsável técnico:** `src/config/company.ts`.
-- **Serviços:** `src/data/services.ts`. Os itens atuais estão marcados como provisórios.
-- **Textos:** arquivos em `src/sections/`.
-- **Logotipo e imagens:** `public/images/`.
-- **Cena 3D:** `src/components/3d/HeroScene.tsx`.
-- **Modelos GLB/GLTF futuros:** coloque em `public/models/`, carregue com `useGLTF` e comprima com glTF Transform/Draco.
-- **Cores e tipografia:** `tailwind.config.js` e `src/styles/index.css`.
-- **Política provisória:** `src/pages/Privacy.tsx`.
+## Como editar
 
-## Formulário
+Edite o `build.py` e rode `python3 build.py`. Não edite os `.html` direto.
 
-Possui validação acessível, honeypot antispam, tempo mínimo de preenchimento e consentimento LGPD. Ele **não simula envio**: enquanto `proposalEndpoint` estiver nulo, a interface informa que falta conectar uma API e oferece e-mail e WhatsApp.
+- **Contato:** `WA_NUMBER`, `WA_SHOW` e `EMAIL` no topo do `build.py` e `WHATSAPP` em `js/forms.js`.
+- **Marcas [CONFIRMAR]:** geradas pela função `confirmar()`.
 
-O endpoint deve aceitar `POST` em JSON. No servidor, implemente rate limit, CAPTCHA/Turnstile, validação, sanitização, política de retenção e envio autenticado de e-mail.
+## Pendências ([CONFIRMAR] no site)
 
-## Desempenho e acessibilidade
+- Telefone/WhatsApp. Está o (11) 93738-4304, do site atual no Wix. Também já apareceram (11) 96722-8000, (11) 97051-7705 e (11) 91342-8293.
+- CNPJ.
+- Nome e registro do responsável técnico.
 
-- Cena 3D carregada por `React.lazy` e `Suspense` em chunk separado;
-- menos partículas, DPR reduzido e baixo consumo no celular;
-- animação pausada quando a aba não está visível;
-- `prefers-reduced-motion` e fallback sem WebGL;
-- HTML semântico, link de salto, foco visível, `aria-live`, teclado e campos identificados.
+## Créditos
 
-## SEO
-
-Metatags, Open Graph, canonical, JSON-LD, `robots.txt` e `sitemap.xml` estão configurados. Revise domínio e imagem social antes da publicação.
-
-## Publicação
-
-### Vercel ou Netlify
-
-1. Envie o repositório ao GitHub e importe na plataforma.
-2. Use `npm run build` e diretório de saída `dist`.
-3. Configure domínio, HTTPS e fallback SPA para `/index.html`.
-
-### Hospedagem tradicional
-
-Execute `npm run build`, envie `dist/` ao diretório público e configure o servidor para devolver `index.html` nas rotas sem arquivo físico.
-
-## Informações ainda necessárias
-
-- Lista oficial e descrição dos serviços;
-- cidades, estados e regiões atendidas;
-- nome e conselho do responsável técnico;
-- licenças, certificações, registros e protocolos;
-- documentos institucionais;
-- CNPJ e endereço;
-- redes sociais oficiais;
-- canal/encarregado de proteção de dados;
-- texto jurídico definitivo da Política de Privacidade;
-- URL da API do formulário;
-- confirmação de que os dois números aceitam WhatsApp;
-- imagem Open Graph definitiva e, se desejado, modelo 3D oficial otimizado.
-
-Nenhuma especialidade, licença, certificação, cliente, número ou resultado não confirmado foi publicado.
+Ilustrações 3D: Fluent Emoji, da Microsoft (MIT, ver `assets/3d/LICENSE.txt`), recoloridas para o turquesa. Fonte Montserrat (OFL). Logo oficial da Equilibrium Multi.
