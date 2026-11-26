@@ -1,6 +1,6 @@
 # Site da Equilibrium Multi
 
-Site estático (HTML, CSS e JavaScript, sem dependências no navegador) da Equilibrium Multi Serviços de Saúde, para o GitHub Pages. Mesma base técnica do site da Cirmed e da Medvita, com a identidade visual do site atual da Equilibrium (Wix): turquesa e ciano do logo, faixa ciano sólida, quadro do formulário em azul com botão marinho e fonte Montserrat.
+Site estático (HTML, CSS e um JavaScript pequeno) da Equilibrium Multi Serviços de Saúde, para o GitHub Pages. Segue o mesmo visual do site atual da Equilibrium no Wix: logo centralizado, foto da equipe com o quadro azul de "Fale Conosco", faixa ciano com título branco, textos em azul ao lado de foto grande e rodapé com logo e contatos. Fonte Nunito Sans, parecida com a Avenir do Wix.
 
 O rascunho anterior em React (setembro) está guardado no branch `rascunho-react`.
 
@@ -8,7 +8,7 @@ O rascunho anterior em React (setembro) está guardado no branch `rascunho-react
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `servicos.html` | Serviços: quem atendemos, o que a Equilibrium faz, montar equipe (8 profissionais + especialidades) pelo WhatsApp, etapas e licitações |
+| `servicos.html` | Serviços: Fale Conosco (pedido de profissionais pelo WhatsApp), Nossos Serviços, o que fazemos, quem atendemos, como funciona e editais |
 | `index.html` | Por enquanto leva para `servicos.html` |
 | `404.html` | Página não encontrada |
 
@@ -29,6 +29,8 @@ Edite o `build.py` e rode `python3 build.py`. Não edite os `.html` direto.
 - CNPJ.
 - Nome e registro do responsável técnico.
 
+- A foto da profissional (`assets/img/profissional-*`) é do banco de imagens do Wix, usada no site atual. A licença do Wix vale para sites no Wix: trocar por foto própria ou de banco licenciado antes do domínio oficial.
+
 ## Créditos
 
-Ilustrações 3D: Fluent Emoji, da Microsoft (MIT, ver `assets/3d/LICENSE.txt`), recoloridas para o turquesa. Fonte Montserrat (OFL). Logo oficial da Equilibrium Multi.
+Logo e foto da equipe tirados do site atual da Equilibrium. Fonte Nunito Sans (OFL).
